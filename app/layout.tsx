@@ -77,7 +77,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}<Analytics /></body>
+      <body>
+        {children}
+        <Analytics />
+        <script
+          defer
+          src="https://www.pvuv.ai/f.js"
+          data-site="KNHBpHvh"
+          data-api="https://in.pvuv.ai"
+        />
+      </body>
     </html>
   );
 }
